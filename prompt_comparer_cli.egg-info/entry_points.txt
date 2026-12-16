@@ -1,0 +1,2 @@
+[console_scripts]
+prompt-compare = prompt_comparer.cli:main

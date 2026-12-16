@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+prompt_comparer/__init__.py
+prompt_comparer/cli.py
+prompt_comparer_cli.egg-info/PKG-INFO
+prompt_comparer_cli.egg-info/SOURCES.txt
+prompt_comparer_cli.egg-info/dependency_links.txt
+prompt_comparer_cli.egg-info/entry_points.txt
+prompt_comparer_cli.egg-info/top_level.txt
+tests/test_cli.py

@@ -1,0 +1,14 @@
+============================================================
+prompt-comparer-cli: Side-by-Side Endpoint Comparison
+============================================================
+
+--- local-ollama ---
+Latency: 0 ms
+Input tokens: 0 | Output tokens: 0 | Cost: $0.0
+ERROR: HTTPConnectionPool(host='localhost', port=1234): Max retries exceeded with url: /v1/v1/chat/completions (Caused by NewConnectionError("HTTPConnection(host='localhost', port=1234): Failed to establish a new connection: [Errno 111] Connection refused"))
+
+--- openai-gpt4 ---
+Latency: 0 ms
+Input tokens: 0 | Output tokens: 0 | Cost: $0.0
+ERROR: 404 Client Error: Not Found for url: https://api.openai.com/v1/v1/chat/completions
+============================================================

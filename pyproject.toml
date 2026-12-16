@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-comparer-cli"
+version = "0.1.0"
+description = "Python CLI comparing prompt outputs across OpenAI-compatible endpoints"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["ai", "llm", "comparison", "prompt"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+prompt-compare = "prompt_comparer.cli:main"

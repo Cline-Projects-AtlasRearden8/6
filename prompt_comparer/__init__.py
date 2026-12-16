@@ -1,0 +1,1 @@
+"""prompt-comparer-cli: Python CLI comparing prompt outputs across OpenAI-compatible endpoints."""
